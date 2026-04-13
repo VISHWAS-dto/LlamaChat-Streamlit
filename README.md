@@ -43,7 +43,7 @@ An interactive chatbot application built using **Streamlit** and **NVIDIA AI End
 ### Clone the Repository
 
 ```bash
-git clone 
+git clone https://github.com/VISHWAS-dto/LlamaChat-Streamlit/blob/main/chatbot.py
 ```
 
 ---
